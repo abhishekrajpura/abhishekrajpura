@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="t d" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
   <title id="t">Abhishek Rajpura. I build AI agents for property management, and I test them before I trust them.</title>
-  <desc id="d">27 hard renter questions, 486 graded answers, 339 automated tests, and analytics across 7,500 plus strata buildings.</desc>
+  <desc id="d">27 hard renter questions, 486 graded answers, 345 automated tests, and analytics across 7,500 plus strata buildings.</desc>
   <rect width="1200" height="420" fill="#f3f0e8"/>
   <rect x="3" y="3" width="1194" height="414" fill="none" stroke="#141414" stroke-width="6"/>
   <rect x="48" y="44" width="336" height="34" fill="#141414"/>
@@ -15,7 +15,7 @@
     <text x="48" y="380" font-size="15" font-weight="600" letter-spacing="1.2" fill="#5f5b52">HARD RENTER QUESTIONS</text>
     <text x="330" y="352" font-size="44" font-weight="900" letter-spacing="-1.5">486</text>
     <text x="330" y="380" font-size="15" font-weight="600" letter-spacing="1.2" fill="#5f5b52">AI ANSWERS GRADED</text>
-    <text x="600" y="352" font-size="44" font-weight="900" letter-spacing="-1.5">339</text>
+    <text x="600" y="352" font-size="44" font-weight="900" letter-spacing="-1.5">345</text>
     <text x="600" y="380" font-size="15" font-weight="600" letter-spacing="1.2" fill="#5f5b52">AUTOMATED TESTS</text>
     <text x="860" y="352" font-size="44" font-weight="900" letter-spacing="-1.5">7,500+</text>
     <text x="860" y="380" font-size="15" font-weight="600" letter-spacing="1.2" fill="#5f5b52">STRATA BUILDINGS ANALYSED</text>

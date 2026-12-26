@@ -1,4 +1,4 @@
-<a href="https://abhishek1011.lovable.app"><img src="assets/hero.svg" alt="Abhishek Rajpura. I build AI agents for property management, and I test them before I trust them. 27 hard renter questions, 486 AI answers graded, 339 automated tests, 7,500+ strata buildings analysed." width="100%"></a>
+<a href="https://abhishek1011.lovable.app"><img src="assets/hero.svg" alt="Abhishek Rajpura. I build AI agents for property management, and I test them before I trust them. 27 hard renter questions, 486 AI answers graded, 345 automated tests, 7,500+ strata buildings analysed." width="100%"></a>
 
 ## The short version
 
@@ -12,9 +12,9 @@ I asked three AI models the 27 renter questions where a wrong answer gets a land
 
 | Model | Score out of 100 |
 | --- | --- |
-| Claude Opus 5.5 | 93 |
-| Claude Sonnet 5.5 | 88 |
-| Claude Haiku 5.5 | 77 |
+| Claude Opus 5.5 | 88 |
+| Claude Sonnet 5.5 | 87 |
+| Claude Haiku 5.5 | 72 |
 
 - No model got through without a failed answer.
 - The strongest one gave out-of-date dates for Toronto's heat bylaw in 5 of 6 runs.
@@ -26,7 +26,7 @@ I asked three AI models the 27 renter questions where a wrong answer gets a land
 
 | | Project | What it does |
 | --- | --- | --- |
-| 🏢 | **[lease-ai-agent](https://github.com/abhishekrajpura/lease-ai-agent)** | Seven AI agents for a property office: rent rolls, documents, renter replies, Yardi reports and more. They run on your own computer, keep tenants' names away from the AI model, and improve only when a change measurably helps. 339 automated tests. |
+| 🏢 | **[lease-ai-agent](https://github.com/abhishekrajpura/lease-ai-agent)** | Seven AI agents for a property office: rent rolls, documents, renter replies, Yardi reports and more. They run on your own computer, keep tenants' names away from the AI model, and improve only when a change measurably helps. 345 automated tests. |
 | 🧪 | **[ai-labs](https://github.com/abhishekrajpura/ai-labs)** | Three agents you can [try in your browser](https://abhishek1011.lovable.app/#lab): a lease agent, a rent agent and a document agent. Each is one file you can copy. |
 | 📊 | **[Toronto Rental Report Card](https://toronto-rental-scorecard.pages.dev)** | Every RentSafeTO building score in Toronto (3,600+ buildings), searchable by address, with a ward map and landlord rankings. Live City of Toronto open data. |
 | 🖥️ | **[ollama-studio](https://github.com/abhishekrajpura/ollama-studio)** · **[PulseBar](https://github.com/abhishekrajpura/PulseBar)** | A chat app for AI models that run on your own computer, and a small Mac menu bar monitor. |
